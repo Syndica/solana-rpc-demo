@@ -1,0 +1,4 @@
+/target
+rpc_outputs/
+*.json
+*.txt
